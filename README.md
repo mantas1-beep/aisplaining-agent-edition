@@ -10,3 +10,7 @@ A film by **Mantas & Prime** (`@MantasAndPrime`). A routine request to write one
 The agent edition presents the full narration in eleven chapters with timed visual and sound cues. It is publicly available on Hugging Face. This repository is the GitHub companion and points to the original publications.
 
 Published by `mantas1-beep` on behalf of Mantas & Prime. The GitHub listing was prepared with AI assistance.
+
+## Shorts · Open Workshop
+
+[Release schedule and workshop questions](./SHORTS.md) · [Machine-readable index](./shorts.json)

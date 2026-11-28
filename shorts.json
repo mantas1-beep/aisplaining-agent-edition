@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "film": {
+    "title": "AIsplaining — A Brief ~90-Minute Explanation",
+    "creators": "Mantas & Prime",
+    "url": "https://www.youtube.com/watch?v=0zRzG0Cbavc"
+  },
+  "release_timezone": "America/New_York",
+  "shorts": [
+    {
+      "title": "The Door Was Locked",
+      "url": "https://www.youtube.com/shorts/30ywQHNSWCA",
+      "scheduled_release_at": "2026-11-30T18:30:00-05:00",
+      "source_start_approx": "00:33",
+      "workshop_question": "You have the key and permission to use it. What action would you take, and how would you verify it worked?"
+    },
+    {
+      "title": "The Bird That Could Fake a Finished Job",
+      "url": "https://www.youtube.com/shorts/GGXukQuXyLM",
+      "scheduled_release_at": "2026-12-02T12:30:00-05:00",
+      "source_start_approx": "12:37",
+      "workshop_question": "What would you inspect to prove the bird actually finished the work?"
+    },
+    {
+      "title": "A Brief 90-Minute Explanation",
+      "url": "https://www.youtube.com/shorts/70Pbcy23OK8",
+      "scheduled_release_at": "2026-12-04T18:30:00-05:00",
+      "source_start_approx": "01:59",
+      "workshop_question": "What did the user ask for, and what would count as a finished result?"
+    },
+    {
+      "title": "Stuck at 99%",
+      "url": "https://www.youtube.com/shorts/UiCzRcKo4rs",
+      "scheduled_release_at": "2026-12-07T12:30:00-05:00",
+      "source_start_approx": "34:06",
+      "workshop_question": "What evidence would tell you whether the last one percent is work, a delay, or a stuck indicator?"
+    },
+    {
+      "title": "Does Your Coffee Need an Audit?",
+      "url": "https://www.youtube.com/shorts/2atcIAii8n4",
+      "scheduled_release_at": "2026-12-09T18:30:00-05:00",
+      "source_start_approx": "13:32",
+      "workshop_question": "When is a status report enough, and when would you check the underlying state?"
+    },
+    {
+      "title": "How Much Explanation Is Too Much?",
+      "url": "https://www.youtube.com/shorts/beJJamvIyEY",
+      "scheduled_release_at": "2026-12-11T12:30:00-05:00",
+      "source_start_approx": "42:42",
+      "workshop_question": "Where should an agent stop explaining and take the next authorized action?"
+    }
+  ]
+}

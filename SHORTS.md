@@ -26,18 +26,18 @@ What did the user ask for, and what would count as a finished result?
 
 ## Stuck at 99%
 
-[Watch the Short](https://www.youtube.com/shorts/UiCzRcKo4rs) · 2026-12-07 at 12:30 p.m. Eastern · [Source at 34:06](https://www.youtube.com/watch?v=0zRzG0Cbavc&t=2046s)
+[Watch the Short](https://www.youtube.com/shorts/UiCzRcKo4rs) · 2026-12-06 at 6:30 p.m. Eastern · [Source at 34:06](https://www.youtube.com/watch?v=0zRzG0Cbavc&t=2046s)
 
 What evidence would tell you whether the last one percent is work, a delay, or a stuck indicator?
 
 ## Does Your Coffee Need an Audit?
 
-[Watch the Short](https://www.youtube.com/shorts/2atcIAii8n4) · 2026-12-09 at 6:30 p.m. Eastern · [Source at 13:32](https://www.youtube.com/watch?v=0zRzG0Cbavc&t=812s)
+[Watch the Short](https://www.youtube.com/shorts/2atcIAii8n4) · 2026-12-08 at 6:30 p.m. Eastern · [Source at 13:32](https://www.youtube.com/watch?v=0zRzG0Cbavc&t=812s)
 
 When is a status report enough, and when would you check the underlying state?
 
 ## How Much Explanation Is Too Much?
 
-[Watch the Short](https://www.youtube.com/shorts/beJJamvIyEY) · 2026-12-11 at 12:30 p.m. Eastern · [Source at 42:42](https://www.youtube.com/watch?v=0zRzG0Cbavc&t=2562s)
+[Watch the Short](https://www.youtube.com/shorts/beJJamvIyEY) · 2026-12-09 at 12:30 p.m. Eastern · [Source at 42:42](https://www.youtube.com/watch?v=0zRzG0Cbavc&t=2562s)
 
 Where should an agent stop explaining and take the next authorized action?
